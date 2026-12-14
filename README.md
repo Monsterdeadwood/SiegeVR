@@ -9,7 +9,9 @@
 
 **Public test build** · Y5S3 Shadow Legacy · PC OpenXR · Solo PvE · LAN PvE and PvP
 
-[Siege VR Discord](https://discord.gg/QNG5QSgdE) · [Join Flat2VR](https://discord.gg/P4q9zt7ek) · [Open the Siege VR thread](https://discord.com/channels/747967102895390741/1563409771816550451)
+<p align="center">
+  <a href="https://discord.gg/PjhD5AT6b"><img src="assets/join-siege-vr-discord.svg" alt="JOIN SIEGE VR DISCORD" width="556"></a>
+</p>
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Rainbow Six Siege VR" width="780">
@@ -73,3 +75,7 @@ Change stance to get behind cover, cross an obstacle with the vault control, the
 | [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Let go of the foregrip for a quick punch, or strike with the rifle itself. |
 | [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR) | Call down a Titan, climb in and send captured shots back with the Vortex Shield. |
 | [You Are Empty: Absolute Edition VR](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | Keep your gun trained ahead with your right hand and strike with your free left. |
+
+---
+
+**Flat2VR** · [Join the Flat2VR Discord](https://discord.gg/flat2vr) · [Open the Rainbow Six Siege VR thread](https://discord.com/channels/747967102895390741/1563409771816550451)

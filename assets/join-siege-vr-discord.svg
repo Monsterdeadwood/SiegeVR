@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="84" viewBox="0 0 556 84" role="img" aria-labelledby="title">
+  <title id="title">Join Siege VR Discord</title>
+  <rect x="1" y="1" width="554" height="82" rx="12" fill="#4752C4" stroke="#828BFF" stroke-width="2"/>
+  <g transform="translate(21 22)" fill="white">
+    <path d="M10 4Q15 1 21 1L23 5Q28 4 33 5L35 1Q41 1 46 4Q55 17 55 31Q48 37 40 39L36 33Q40 32 43 29L41 28Q28 35 15 28L13 29Q16 32 20 33L16 39Q8 37 1 31Q1 17 10 4Z"/>
+    <g fill="#4752C4">
+      <ellipse cx="19" cy="20" rx="4.6" ry="5.6"/>
+      <ellipse cx="37" cy="20" rx="4.6" ry="5.6"/>
+    </g>
+  </g>
+  <text x="284" y="52" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" letter-spacing=".35">JOIN SIEGE VR DISCORD</text>
+  <path d="M510 53L532 31M511 31H532V52" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
