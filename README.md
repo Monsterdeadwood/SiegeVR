@@ -1,11 +1,11 @@
 # Rainbow Six Siege VR
 
 > [!IMPORTANT]
-> **[Download Siege VR Launcher 1.2.38 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r555-launcher-1.2.38/Siege_VR_Launcher_1.2.38.exe)**
+> **[Download Siege VR Launcher 1.2.39 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r558-launcher-1.2.39/Siege_VR_Launcher_1.2.39.exe)**
 >
-> Siege VR R555 is included. For a first install, download just the launcher.
+> Siege VR R558 is included. For a first install, download just the launcher.
 >
-> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r555-launcher-1.2.38/SIEGE_VR_R555_TEST_20261221.zip) · [R555 release notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r555-launcher-1.2.38) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
+> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r558-launcher-1.2.39/SIEGE_VR_R558_TEST_20261221.zip) · [R558 release notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r558-launcher-1.2.39) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
 
 **Public test build** · Y5S3 Shadow Legacy · PC OpenXR · Solo PvE · LAN PvE and PvP
 
@@ -40,10 +40,10 @@ Change stance to get behind cover, cross an obstacle with the vault control, the
 ## Installation
 
 1. Install **Y5S3 Shadow Legacy (Y5S3.3.1)** with your Steam copy using the [Throwback Launcher](https://github.com/xeralin/ThrowbackLauncher). Start Siege once and close it.
-2. Open the [Siege VR Launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r555-launcher-1.2.38/Siege_VR_Launcher_1.2.38.exe), select your Shadow Legacy folder and install the mod. Already using the launcher? Close Siege and select **Check for updates**.
-3. Connect your PC VR headset, start your OpenXR runtime and select **Play in VR**. Try **Local Training Grounds** for your first match. For LAN tests, use R555 on both PCs.
+2. Open the [Siege VR Launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r558-launcher-1.2.39/Siege_VR_Launcher_1.2.39.exe), select your Shadow Legacy folder and install the mod. Already using the launcher? Close Siege and select **Check for updates**.
+3. Connect your PC VR headset, start your OpenXR runtime and select **Play in VR**. Try **Local Training Grounds** for your first match. For LAN tests, use R558 on both PCs.
 
-**Manual install** — Put the [R555 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r555-launcher-1.2.38/SIEGE_VR_R555_TEST_20261221.zip) beside `RainbowSix.exe` and `LaunchR6.exe`. Extract the whole mod folder there, then run `RUN.bat` inside it.
+**Manual install** — Put the [R558 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r558-launcher-1.2.39/SIEGE_VR_R558_TEST_20261221.zip) beside `RainbowSix.exe` and `LaunchR6.exe`. Extract the whole mod folder there, then run `RUN.bat` inside it.
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
