@@ -1,11 +1,11 @@
 # Rainbow Six Siege VR
 
 > [!IMPORTANT]
-> **[Download Siege VR Launcher 1.2.45 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.45/Siege_VR_Launcher_1.2.45.exe)**
+> **[Download Siege VR Launcher 1.2.46 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.46/Siege_VR_Launcher_1.2.46.exe)**
 >
 > Siege VR R577 is included. For a first install, download the launcher.
 >
-> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.45/SIEGE_VR_R577_TEST_20261226.zip) · [R577 release notes and checksums](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r577-launcher-1.2.45) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
+> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.46/SIEGE_VR_R577_TEST_20261226.zip) · [R577 release notes and checksums](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r577-launcher-1.2.46) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
 
 **Public test build** · Y5S3 Shadow Legacy · PC OpenXR · Solo PvE · LAN PvE and PvP
 
@@ -21,7 +21,7 @@
 
 [![Siege VR Launcher 1.2.39 showing R558 setup, OpenXR and LAN options](assets/launcher/siege-vr-launcher.jpg)](assets/launcher/siege-vr-launcher.jpg)
 
-The launcher guides you through Steam access, Shadow Legacy detection and mod installation. Once setup is complete, select **Play in VR**. The screenshot above shows the earlier 1.2.39 layout; the current download is 1.2.45 with R577.
+The launcher guides you through Steam access, Shadow Legacy detection and mod installation. Once setup is complete, select **Play in VR**. The screenshot above shows the earlier 1.2.39 layout; the current download is 1.2.46 with R577.
 
 <a name="features"></a>
 
@@ -48,12 +48,12 @@ Change stance to get behind cover, cross an obstacle with the vault control, the
 ## Installation
 
 1. Install **Y5S3 Shadow Legacy (Steam build 15018155)** with your Steam copy using the [Throwback Launcher](https://github.com/xeralin/ThrowbackLauncher). Start Siege once and close it.
-2. Open [**Siege VR Launcher 1.2.45**](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.45/Siege_VR_Launcher_1.2.45.exe), select your compatible Shadow Legacy folder and choose **Update to R577** or **Verify & install R577**. Existing users can select **Check for updates** with Siege closed.
+2. Open [**Siege VR Launcher 1.2.46**](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.46/Siege_VR_Launcher_1.2.46.exe), select your compatible Shadow Legacy folder and choose **Update to R577** or **Verify & install R577**. Existing users can select **Check for updates** with Siege closed.
 3. Connect your PC VR headset, start its OpenXR runtime and choose **Play in VR**. Try a local match first. Use **R577 on both PCs** for LAN playtests.
 
-**Manual install** — Put the [R577 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.45/SIEGE_VR_R577_TEST_20261226.zip) beside **RainbowSix.exe** and **LaunchR6.exe**. Extract the whole mod folder there, then open **RUN.bat** inside it. Keep the previous version separately.
+**Manual install** — Put the [R577 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r577-launcher-1.2.46/SIEGE_VR_R577_TEST_20261226.zip) beside **RainbowSix.exe** and **LaunchR6.exe**. Extract the whole mod folder there, then open **RUN.bat** inside it. Keep the previous version separately.
 
-Face forward and tap **Left Menu** to recenter. With normal firearm loadouts, the VR hands start empty. Open your hand before squeezing **Right Grip** at the right shoulder for the primary or at the right hip for the sidearm. [Current controls, camera comparison and test limits](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r577-launcher-1.2.45).
+Face forward and tap **Left Menu** to recenter. With normal firearm loadouts, the VR hands start empty. Open your hand before squeezing **Right Grip** at the right shoulder for the primary or at the right hip for the sidearm. [Current controls, camera comparison and test limits](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r577-launcher-1.2.46).
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
