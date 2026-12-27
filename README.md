@@ -1,11 +1,13 @@
 # Rainbow Six Siege VR
 
 > [!IMPORTANT]
-> **[Download Siege VR Launcher 1.2.51 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r595-launcher-1.2.51/Siege_VR_Launcher_1.2.51.exe)**
+> **[Download Siege VR Launcher 1.2.53 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r597-launcher-1.2.53/Siege_VR_Launcher_1.2.53.exe)**
 >
-> Siege VR R595 is included. For a first install, download the launcher.
+> Siege VR R597 is included. For a first install, download the launcher.
 >
-> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r595-launcher-1.2.51/SIEGE_VR_R595_TEST_20261227.zip) · [R595 release notes and checksums](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r595-launcher-1.2.51) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
+> **Microphone privacy** · The launcher defaults to **Open mic**. Both teams can hear you within 15 m in a shared LAN match, even through walls. Voice is unencrypted. Use a trusted network and choose **Push to talk** or **Voice off** before launching if preferred. The manual ZIP starts with voice off.
+>
+> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r597-launcher-1.2.53/SIEGE_VR_R597_TEST_20261227.zip) · [R597 release notes and checksums](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r597-launcher-1.2.53) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
 
 **Public test build** · Y5S3 Shadow Legacy · PC OpenXR · Solo PvE · LAN PvE and PvP
 
@@ -21,7 +23,7 @@
 
 [![Siege VR Launcher 1.2.39 showing R558 setup, OpenXR and LAN options](assets/launcher/siege-vr-launcher.jpg)](assets/launcher/siege-vr-launcher.jpg)
 
-The launcher guides you through Steam access, Shadow Legacy detection and mod installation. Once setup is complete, select **Play in VR**. The screenshot above shows the earlier 1.2.39 layout; the current download is 1.2.51 with R595.
+The launcher guides you through Steam access, Shadow Legacy detection and mod installation. Once setup is complete, select **Play in VR**. The screenshot above shows the earlier 1.2.39 layout; the current download is 1.2.53 with R597.
 
 <a name="features"></a>
 
@@ -29,7 +31,9 @@ The launcher guides you through Steam access, Shadow Legacy detection and mod in
 
 **Stereo VR · Tracked weapon aiming · Two-handed foregrip · Body inventory · Stance, vault and gadget controls**
 
-**R595 public playtest.** Six control presets, tap/hold/double-tap bindings, split crouch/prone/stand/vault controls and a revised prone-to-standing sequence. The Dual A presets put the secondary gadget on tap A and the operator ability on hold A. The launcher adds playlist recovery and clearer CPU diagnostics. The supplied report records 722 C++ checks and a final 520-frame XR Sim run. Physical-headset, second-round and two-PC LAN feedback is still needed.
+**R597 co-op playtest.** Enable **Share VR poses** on both PCs. Choose **Sway co-op** for Y to mute and double X to ping, or **Co-op** for hold R3 with push to talk. The launcher includes both layouts.
+
+The camera holds the horizon steady on rappel by default and rolls back smoothly after an inverted exit if flips are enabled. Try the left-hand magazine, right-hand breaching charge, motion-directed flashbang and the optional **Super dark** flashlight effect. Please report laser dropouts, menu input issues and teammate weapon alignment with logs from both PCs.
 
 ### <img src="assets/feature-icons/grip.png" width="20" height="20" alt=""> Reach for the foregrip to brace your rifle
 
@@ -48,12 +52,12 @@ Change stance to get behind cover, cross an obstacle with the vault control, the
 ## Installation
 
 1. Install **Y5S3 Shadow Legacy (Steam build 15018155)** with your Steam copy using the [Throwback Launcher](https://github.com/xeralin/ThrowbackLauncher). Start Siege once and close it.
-2. Open [**Siege VR Launcher 1.2.51**](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r595-launcher-1.2.51/Siege_VR_Launcher_1.2.51.exe), select your compatible Shadow Legacy folder and choose **Update to R595** or **Verify & install R595**. Existing users can select **Check for updates** with Siege closed.
-3. Connect your PC VR headset, start its OpenXR runtime and choose **Play in VR**. Try a local match first. Use **R595 on both PCs** for LAN playtests.
+2. Open [**Siege VR Launcher 1.2.53**](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r597-launcher-1.2.53/Siege_VR_Launcher_1.2.53.exe), select your compatible Shadow Legacy folder and choose **Update to R597** or **Verify & install R597**. Existing users can select **Check for updates** with Siege closed.
+3. Connect your PC VR headset, start its OpenXR runtime and choose **Play in VR**. Try a local match first. Use **R597 on both PCs** for LAN playtests.
 
-**Manual install** — Put the [R595 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r595-launcher-1.2.51/SIEGE_VR_R595_TEST_20261227.zip) beside **RainbowSix.exe** and **LaunchR6.exe**. Extract the whole mod folder there, then open **RUN.bat** inside it. Keep the previous version separately.
+**Manual install** — Put the [R597 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r597-launcher-1.2.53/SIEGE_VR_R597_TEST_20261227.zip) beside **RainbowSix.exe** and **LaunchR6.exe**. Extract the whole mod folder there, then open **RUN.bat** inside it. Keep the previous version separately.
 
-Face forward and tap **Left Menu** to recenter. With normal firearm loadouts, the VR hands start empty. Open your hand before squeezing **Right Grip** at the right shoulder for the primary or at the right hip for the sidearm. [Current controls, camera comparison and test limits](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r595-launcher-1.2.51).
+Face forward and tap **Left Menu** to recenter. With normal firearm loadouts, the VR hands start empty. Open your hand before squeezing **Right Grip** at the right shoulder for the primary or at the right hip for the sidearm. [Co-op controls, voice settings and test limits](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r597-launcher-1.2.53).
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
