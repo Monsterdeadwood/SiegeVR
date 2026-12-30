@@ -9,7 +9,7 @@
 >
 > [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/SIEGE_VR_R601_TEST_20261228.zip) · [R601 release notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r601-launcher-1.2.57) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
 >
-> Playing **Operation Chimera 11726982**? Use the [separate Chimera launcher](https://github.com/Monsterdeadwood/SiegeVR-Chimera). Its Quest 3 experiment has separate requirements.
+> **Coming back from Chimera 1.18?** Close Chimera, open [Launcher 1.2.57](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe) and use your **Shadow Legacy** installation (Steam build **15018155**). Keep the two game folders separate.
 
 **Public test build** · Y5S3 Shadow Legacy · PC OpenXR · Solo PvE · LAN PvE and PvP
 
@@ -97,7 +97,6 @@ Face forward and tap **Left Menu** to recenter. With normal firearm loadouts, th
 | [LIMBO VR](https://github.com/Monsterdeadwood/LIMBOVR) | OpenXR and a portable launcher for the original PC game. | [Download](https://github.com/Monsterdeadwood/LIMBOVR/releases/latest) |
 | [Metro 2033 VR](https://github.com/Monsterdeadwood/Metro2033VR) | The original 2010 campaign with VR weapons and movement. | [Download](https://github.com/Monsterdeadwood/Metro2033VR/releases/latest) |
 | [MORDHAU VR](https://github.com/Monsterdeadwood/MordhauVR) | Practice melee combat with a bot on PC. | [Download](https://github.com/Monsterdeadwood/MordhauVR/releases/latest) |
-| [Rainbow Six Siege VR · Chimera](https://github.com/Monsterdeadwood/SiegeVR-Chimera) | A separate PC launcher for build 11726982 and an experimental Quest 3 helper. | [Download](https://github.com/Monsterdeadwood/SiegeVR-Chimera/releases/latest) |
 | [Rainbow Six Vegas VR](https://github.com/Monsterdeadwood/Vegas1VR) | Play the 2006 game’s Mexico missions with tracked controls. | [Download](https://github.com/Monsterdeadwood/Vegas1VR/releases/latest) |
 | [Shadowrun (2007) VR](https://github.com/Monsterdeadwood/ShadowrunVR) | Stereo rendering, tracked weapons and controller-driven buy menus. | [Download](https://github.com/Monsterdeadwood/ShadowrunVR/releases/latest) |
 | [Splinter Cell Double Agent VR · PC](https://github.com/Monsterdeadwood/DoubleAgentPCVR) | The GOG Next Gen campaign with first-person stealth and two-handed rifle control. | [Download](https://github.com/Monsterdeadwood/DoubleAgentPCVR/releases/latest) |
