@@ -1,9 +1,19 @@
 # Rainbow Six Siege VR
 
+**Choose your Siege build.** Both Windows launchers include the VR module. Keep the two game folders separate.
+
+### Outbreak 2.0.11 · Y3S1 Chimera
+
+**[Download Outbreak 2.0.11 (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/outbreak-2.0.11/Siege_VR_Outbreak_2.0.11.exe)** · [Release notes and setup](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/outbreak-2.0.11)
+
+Use Steam build **11726982**. Connect your OpenXR headset and choose **Install & play**, or select your existing Chimera installation. To update an earlier Outbreak version, close the game and run the EXE above.
+
+### Shadow Legacy R601 · Y5S3
+
 > [!IMPORTANT]
-> **[Download Siege VR Launcher 1.2.57 for Windows (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe)**
+> **[Download Shadow Legacy Launcher 1.2.57 (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe)**
 >
-> Siege VR R601 is included. For a first install, download the launcher.
+> Use Steam build **15018155**. If you already play R601, keep your current launcher. GitHub’s **Latest** link stays on this version.
 >
 > **Microphone privacy** · The launcher defaults to **Open mic**. Both teams can hear you within 15 m in a shared LAN match, even through walls. Voice is unencrypted. Use a trusted network and choose **Push to talk** or **Voice off** before launching if preferred. The manual ZIP starts with voice off.
 >
@@ -21,7 +31,7 @@
   <img src="assets/vr-banner.png" alt="Rainbow Six Siege VR" width="780">
 </p>
 
-## Launcher
+## Shadow Legacy launcher
 
 [![Siege VR Launcher 1.2.39 showing R558 setup, OpenXR and LAN options](assets/launcher/siege-vr-launcher.jpg)](assets/launcher/siege-vr-launcher.jpg)
 
@@ -53,7 +63,7 @@ Change stance to get behind cover, cross an obstacle with the vault control, the
 
 <a name="installation"></a>
 
-## Installation
+## Installation for Shadow Legacy R601
 
 1. Install **Y5S3 Shadow Legacy (Steam build 15018155)** with your Steam copy using the [Throwback Launcher](https://github.com/xeralin/ThrowbackLauncher). Start Siege once and close it.
 2. Open [**Siege VR Launcher 1.2.57**](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe), select your compatible Shadow Legacy folder and choose **Update to R601** or **Verify & install R601**. Existing users can select **Check for updates** with Siege closed.
