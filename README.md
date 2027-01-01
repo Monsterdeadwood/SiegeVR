@@ -1,45 +1,47 @@
 # Rainbow Six Siege VR
 
-**Choose your Siege build.** Both Windows launchers include the VR module. Keep the two game folders separate.
+**[Download Siege VR Launcher 2.0.13 for Windows](https://github.com/Monsterdeadwood/SiegeVR/releases/download/outbreak-2.0.13/Siege_VR_Launcher_2.0.13.exe)** · [Release notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/outbreak-2.0.13) · [Join Flat2VR](https://discord.gg/flat2vr) · [Siege VR thread](https://discord.com/channels/747967102895390741/1563409771816550451)
 
-### Outbreak 2.0.11 · Y3S1 Chimera
-
-**[Download Outbreak 2.0.11 (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/outbreak-2.0.11/Siege_VR_Outbreak_2.0.11.exe)** · [Release notes and setup](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/outbreak-2.0.11)
-
-Use Steam build **11726982**. Connect your OpenXR headset and choose **Install & play**, or select your existing Chimera installation. To update an earlier Outbreak version, close the game and run the EXE above.
-
-### Shadow Legacy R601 · Y5S3
+**Operation Chimera / Outbreak · PC OpenXR · Steam build 11726982**
 
 > [!IMPORTANT]
-> **[Download Shadow Legacy Launcher 1.2.57 (.exe)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe)**
->
-> Use Steam build **15018155**. If you already play R601, keep your current launcher. GitHub’s **Latest** link stays on this version.
->
-> **Microphone privacy** · The launcher defaults to **Open mic**. Both teams can hear you within 15 m in a shared LAN match, even through walls. Voice is unencrypted. Use a trusted network and choose **Push to talk** or **Voice off** before launching if preferred. The manual ZIP starts with voice off.
->
-> [Manual install (.zip)](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/SIEGE_VR_R601_TEST_20261228.zip) · [R601 release notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r601-launcher-1.2.57) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
->
-> **Coming back from Chimera 1.18?** Close Chimera, open [Launcher 1.2.57](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe) and use your **Shadow Legacy** installation (Steam build **15018155**). Keep the two game folders separate.
+> **Coming from Shadow Legacy R601?** The launcher now offers 2.0.13. This switches you to Chimera, which needs a separate game installation. Keep your Year 5 folder intact. [Shadow Legacy manual setup](#installation-for-shadow-legacy-r601) is still available.
 
-**Public test build** · Y5S3 Shadow Legacy · PC OpenXR · Solo PvE · LAN PvE and PvP
+## Play Outbreak
+
+1. Close Siege and update your launcher. If you have an older standalone build, run the EXE above. It includes the VR module.
+2. [Join Flat2VR](https://discord.gg/flat2vr), accept the server rules and choose **Verify with Discord**. Launch requires an online membership check.
+3. Connect your PC VR headset and start your usual OpenXR runtime. Select your Chimera installation or choose **Install & play**.
+
+[![Siege VR 2.0.13 showing the Flat2VR verification step](assets/launcher/siege-vr-2.0.13.png)](assets/launcher/siege-vr-2.0.13.png)
+
+## Try the drone and Montagne’s shield
+
+- **Stereo drone camera** — drive with the left stick and steer with the right. Turn your head to look around without changing direction. On the sw3d3r profile, double-tap **Y** to deploy a drone on supported operators. Press **B** to return.
+- **Two-handed shield** — extend Montagne’s shield and holster the P9. Reach for the second handle with your right hand and squeeze Grip. A short pulse confirms the grab.
+- **Send feedback** — select **Logs for Discord**, then **Show ZIP in folder**. Attach the ZIP in the [Siege VR thread](https://discord.com/channels/747967102895390741/1563409771816550451).
 
 <p align="center">
-  <a href="https://discord.gg/QNG5QSgdE"><img src="assets/join-siege-vr-discord.svg" alt="JOIN SIEGE VR DISCORD" width="556"></a>
+  <a href="assets/screenshots/montagne-shield-2.0.13.png"><img src="assets/screenshots/montagne-shield-2.0.13.png" width="510" alt="Montagne holding both handles of the extended shield in VR"></a>
 </p>
+
+---
+
+## Shadow Legacy R601 · Y5S3
+
+**[R601 manual ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/SIEGE_VR_R601_TEST_20261228.zip)** · [R601 release notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r601-launcher-1.2.57) · [All releases](https://github.com/Monsterdeadwood/SiegeVR/releases)
+
+The following controls and setup apply to **Shadow Legacy (Steam build 15018155)**. Launcher 1.2.57 checks for updates to Chimera. To stay on R601, use the manual ZIP and follow the steps below.
+
+> **Microphone privacy** · The launcher defaults to **Open mic**. Both teams can hear you within 15 m in a shared LAN match, even through walls. Voice is unencrypted. Use a trusted network and choose **Push to talk** or **Voice off** before launching if preferred. The manual ZIP starts with voice off.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Rainbow Six Siege VR" width="780">
 </p>
 
-## Shadow Legacy launcher
-
-[![Siege VR Launcher 1.2.39 showing R558 setup, OpenXR and LAN options](assets/launcher/siege-vr-launcher.jpg)](assets/launcher/siege-vr-launcher.jpg)
-
-The launcher guides you through Steam access, Shadow Legacy detection and mod installation. Once setup is complete, select **Play in VR**. The screenshot shows the 1.2.39 layout. The current download includes launcher 1.2.57 and mod R601.
-
 <a name="features"></a>
 
-## Features
+## Shadow Legacy features
 
 **Stereo VR · Tracked weapon aiming · Two-handed foregrip · Body inventory · Stance, vault and gadget controls**
 
@@ -66,10 +68,8 @@ Change stance to get behind cover, cross an obstacle with the vault control, the
 ## Installation for Shadow Legacy R601
 
 1. Install **Y5S3 Shadow Legacy (Steam build 15018155)** with your Steam copy using the [Throwback Launcher](https://github.com/xeralin/ThrowbackLauncher). Start Siege once and close it.
-2. Open [**Siege VR Launcher 1.2.57**](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/Siege_VR_Launcher_1.2.57.exe), select your compatible Shadow Legacy folder and choose **Update to R601** or **Verify & install R601**. Existing users can select **Check for updates** with Siege closed.
-3. Connect your PC VR headset, start its OpenXR runtime and choose **Play in VR**. Try a local match first. Use **R601 on both PCs** for LAN playtests.
-
-**Manual install** — Put the [R601 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/SIEGE_VR_R601_TEST_20261228.zip) beside **RainbowSix.exe** and **LaunchR6.exe**. Extract the whole mod folder there, then open **RUN.bat** inside it. Keep the previous version separately.
+2. Put the [R601 ZIP](https://github.com/Monsterdeadwood/SiegeVR/releases/download/r601-launcher-1.2.57/SIEGE_VR_R601_TEST_20261228.zip) beside **RainbowSix.exe** and **LaunchR6.exe**. Extract the whole mod folder there, then open **RUN.bat** inside it. Keep the previous version separately.
+3. Connect your PC VR headset and start its OpenXR runtime before launching the game. Use **R601 on both PCs** for LAN playtests.
 
 Face forward and tap **Left Menu** to recenter. With normal firearm loadouts, the VR hands start empty. Open your hand before squeezing **Right Grip** at the right shoulder for the primary or at the right hip for the sidearm. [Voice settings and LAN playtest notes](https://github.com/Monsterdeadwood/SiegeVR/releases/tag/r601-launcher-1.2.57).
 
